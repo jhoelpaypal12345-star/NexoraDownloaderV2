@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexora Downloader</string>
+    <string name="notification_channel_downloads">Descargas activas</string>
+    <string name="notification_channel_downloads_desc">Progreso de descargas en segundo plano de Nexora Downloader</string>
+</resources>

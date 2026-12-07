@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Strict TLS certificate validation using system trust anchors.
+  Cleartext HTTP is permitted solely because users explicitly download files
+  from user-supplied HTTP/HTTPS links and HTTP redirects.
+  HTTPS connections always enforce standard system X.509 certificate validation.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
